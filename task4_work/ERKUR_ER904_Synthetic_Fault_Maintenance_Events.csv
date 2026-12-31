@@ -1,0 +1,25 @@
+﻿event_id,start_timestamp,end_timestamp,downtime_minutes,fault_type,alarm_code,event_class,data_provenance,maintenance_action_note
+EV001,2026-09-03 09:40:00,2026-09-03 10:10:00,30,FORM_HEATING_INSTABILITY,SIM-101,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV002,2026-09-06 02:20:00,2026-09-06 03:00:00,40,VACUUM_PERFORMANCE_LOSS,SIM-102,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV003,2026-09-09 00:00:00,2026-09-09 00:50:00,50,PUNCH_CUT_MISALIGNMENT,SIM-103,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV004,2026-09-11 09:40:00,2026-09-11 10:40:00,60,STACKING_FEED_JAM,SIM-104,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV005,2026-09-14 02:20:00,2026-09-14 03:30:00,70,COOLING_PERFORMANCE_LOSS,SIM-105,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV006,2026-09-16 12:00:00,2026-09-16 13:20:00,80,AIR_SUPPLY_DROP,SIM-106,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV007,2026-09-19 04:50:00,2026-09-19 06:20:00,90,FORM_HEATING_INSTABILITY,SIM-101,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV008,2026-09-21 14:20:00,2026-09-21 14:50:00,30,VACUUM_PERFORMANCE_LOSS,SIM-102,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV009,2026-09-24 00:00:00,2026-09-24 00:40:00,40,PUNCH_CUT_MISALIGNMENT,SIM-103,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV010,2026-09-26 16:50:00,2026-09-26 17:40:00,50,STACKING_FEED_JAM,SIM-104,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV011,2026-09-29 02:20:00,2026-09-29 03:20:00,60,COOLING_PERFORMANCE_LOSS,SIM-105,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV012,2026-10-01 04:50:00,2026-10-01 06:00:00,70,AIR_SUPPLY_DROP,SIM-106,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV013,2026-10-04 02:20:00,2026-10-04 03:40:00,80,FORM_HEATING_INSTABILITY,SIM-101,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV014,2026-10-06 21:40:00,2026-10-06 23:10:00,90,VACUUM_PERFORMANCE_LOSS,SIM-102,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV015,2026-10-09 00:00:00,2026-10-09 00:30:00,30,PUNCH_CUT_MISALIGNMENT,SIM-103,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV016,2026-10-11 12:00:00,2026-10-11 12:40:00,40,STACKING_FEED_JAM,SIM-104,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV017,2026-10-13 00:00:00,2026-10-13 00:50:00,50,COOLING_PERFORMANCE_LOSS,SIM-105,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV018,2026-10-15 09:40:00,2026-10-15 10:40:00,60,AIR_SUPPLY_DROP,SIM-106,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV019,2026-10-17 21:40:00,2026-10-17 22:50:00,70,FORM_HEATING_INSTABILITY,SIM-101,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV020,2026-10-20 04:50:00,2026-10-20 06:10:00,80,VACUUM_PERFORMANCE_LOSS,SIM-102,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV021,2026-10-22 02:20:00,2026-10-22 03:50:00,90,PUNCH_CUT_MISALIGNMENT,SIM-103,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV022,2026-10-24 19:10:00,2026-10-24 19:40:00,30,STACKING_FEED_JAM,SIM-104,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV023,2026-10-27 02:20:00,2026-10-27 03:00:00,40,COOLING_PERFORMANCE_LOSS,SIM-105,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded
+EV024,2026-10-29 02:20:00,2026-10-29 03:10:00,50,AIR_SUPPLY_DROP,SIM-106,UNPLANNED_STOP,SIMULATED,Inspection and corrective action simulated; no real factory action recorded

@@ -1,0 +1,1 @@
+These were legacy retrieval CSVs from the earlier prototype. They are NOT loaded by the updated app.py. In particular, factory_oem_chunks.csv refers to Handtmann equipment and must not be used as ERKUR ER 90-4 documentation.

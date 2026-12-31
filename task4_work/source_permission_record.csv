@@ -1,0 +1,5 @@
+source,type,provider,how_obtained,permission_status,notes
+Teaching Maintenance SOP for Predictive Maintenance,Supplied teaching SOP (04_Maintenance_RAG_Chunks.csv),Course (Eng. Iman Hindi),Supplied with assignment,Approved by assignment brief,"Educational simulation, not an OEM manual"
+"Handtmann VF 608/610 Operating Manual (Issue 04/2021, Part No. 9019032)",OEM operating manual,Albert Handtmann Maschinenfabrik,Provided by team from factory case study,TO CONFIRM with tutor,"Chunks are short condensed paraphrases with section refs, not full text. Do not upload the full manual unless approved."
+"Handtmann VF608-VF610 Spare Parts List (Ed. 08/2013, 896599)",OEM spare parts list,Albert Handtmann Maschinenfabrik,Provided by team from factory case study,TO CONFIRM with tutor,Only a few wear-part numbers quoted (OEM-30).
+2026 Master Plan Maintenance (xlsx),Factory internal PM schedule,AlKaseeh Jameed factory,Provided by team,TO CONFIRM - proprietary,Not used in RAG chunks. Do not include in the shared upload without factory permission.

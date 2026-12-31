@@ -1,0 +1,5 @@
+Place the genuine Task 2 trained pipeline file here with this exact name:
+t2_best_model_pipeline.pkl
+
+Do not create a dummy model or rename a different file to imitate the pipeline.
+The app validates that expected feature columns exist before prediction.

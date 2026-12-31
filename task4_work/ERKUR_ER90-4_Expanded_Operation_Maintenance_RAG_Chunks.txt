@@ -1,0 +1,1036 @@
+ERKUR ER 90-4 | SOURCE-ATTRIBUTED RAG KNOWLEDGE BASE
+Plain-text chunk format: UTF-8 | Version 2.0 (extended) | 2026-11-26
+For Introduction to AI & Data Science student projects
+
+CRITICAL DOCUMENTATION NOTICE
+- This text is NOT an original manufacturer operating or maintenance manual.
+- The model-specific manufacturer document located is a technical brochure and a product webpage.
+- An OEM general services page is included for maintenance-service information.
+- Model-specific fault codes, schedules, procedures and site SOPs have NOT been verified.
+- Only chunks with SOURCE_ID beginning OEM are attributable to Erkur.
+- EDU chunks are clearly identified educational commentary/templates; they are NOT OEM instructions.
+- Do not use this file to operate, troubleshoot, isolate, adjust or service industrial machinery.
+- For any safety-critical action, consult authorized factory staff and the serial-specific OEM manual.
+
+SOURCE REGISTER
+OEM-BROCHURE | https://erkur.com/files/er90.pdf
+OEM-PRODUCT | https://thermoform.erkur.com/90-4/
+OEM-SERVICE | https://thermoform.erkur.com/services/
+OEM-CONTACT | https://www.erkur.com/
+OSHA-THERMOFORM | https://www.osha.gov/etools/machine-guarding/plastics-machinery/thermoforming-machines
+OSHA-LOTO | https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147
+EDU-MAINT | Structured educational maintenance and operations reference, NOT an ERKUR operation/maintenance manual
+TRADE-2025 | https://www.k-online.com/vis/v1/en/exhprofiles/DEuDndmzTDGKRwJLijzeQQ/details/prodinfo%3DYWvQnPLQSvKaO1FIKWcVzA
+VISIT-PHOTOS | User-supplied Future Pack visit photographs, 2026-11-23
+EDU | Educational notes drafted for the student RAG task, not a published document
+
+ADDITIONAL SOURCE DISCLAIMER (V2)
+- No publicly verifiable ER 90-4 serial-specific Operation & Maintenance Manual or spare-parts catalogue was located.
+- Expanded maintenance / operation / spare replacement chunks are educational reference material based on ERKUR public descriptions and recognized machine safety concepts. They are NOT literal excerpts or approved maintenance instructions.
+- Component presence, fitted sensors, PLC tag names, alarm identifiers, service intervals, wear limits, torque values, lubricant grades, replacement part numbers and commissioned setpoints are UNKNOWN without factory/OEM records.
+- Never use this reference as a stand-alone procedure for physical machine intervention.
+
+RAG RETRIEVAL RULES
+1. Retrieve chunks using CHUNK_ID and return source ID and URL, if available.
+2. Never transform an EDU hypothesis into an OEM fact.
+3. If the procedure is not present, state what is missing rather than guessing.
+4. Never imply simulated predictive-maintenance data are OEM or factory measurements.
+5. In conflicting specifications, state both documents, their contexts, and request serial-specific verification.
+
+[CHUNK_ID: ER90-4-001]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: identity]
+[TITLE: Equipment identity and source limitation]
+[SOURCE_ID: VISIT-PHOTOS]
+[SOURCE_TYPE: photos]
+[PROVENANCE: Visit observation]
+[STATUS: OBSERVATION_ONLY]
+[CONTENT]
+The equipment fascia visible in the supplied factory photograph reads 'erkurmakine 90-4'. The manufacturer markets the ER 90-4 as a thermoforming machine. The nameplate, serial number, manufacturing year, installed options, and facility-specific configuration cannot be confirmed from these images.
+[IMPORTANT_NOTE]
+Not an OEM operating manual. Verify serial number and original instruction documents with Future Pack before any machine-specific operational or maintenance use.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-002]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: identity]
+[TITLE: Manufacturer and ER 90 Series]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The OEM ER 90 Series brochure identifies ER 90-3 and ER 90-4 as thermoforming machines by Erkur Makine. These are distinct configurations in the same series. The ER 90-4 is the four-station variant.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-003]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: process]
+[TITLE: ER 90-4 documented function]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The ER 90-4 function is 'Form-Punch-Cut-Stack'. This defines the four machine process stages described in the brochure. The ER 90-3 is listed as 'Form-Cut-Stack', without the punch stage.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-004]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: process]
+[TITLE: Educational interpretation of process stages]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: educational interpretation]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Conceptual explanation only: Forming shapes a heated plastic sheet to the intended product geometry; punching creates designated openings/features; cutting separates the shaped product; stacking collects products after processing. This is a conceptual interpretation of the manufacturer's stage labels, not an OEM setup or operation sequence.
+[IMPORTANT_NOTE]
+Do not use as startup/shutdown instructions or as evidence of the exact installed tooling or product at Future Pack.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-005]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Mould and forming envelope]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+Maximum mould size: 920 x 720 mm. Forming/cutting area: 870 x 670 mm. Maximum product height: +150 mm / -150 mm. The brochure also lists forming mould heights, which depend on upper/lower tooling and adapter arrangement; the actual fitted tooling dimensions must be verified from site drawings.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-006]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Sheet feeding specifications]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+Maximum sheet width: 960 mm. Sheet thickness: 0.1–1.8 mm. Maximum sheet roll weight: 1,500 kg. Maximum sheet unwinder reel dimension: 1,300 mm. These are OEM brochure values, not proof of the actual factory's operating setpoints.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-007]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Machine cycle capability]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The OEM brochure lists maximum dry-cycle speed of 70 cycles/minute for the ER 90 Series. A dry-cycle value must not be treated as the actual production speed or a universal operating setpoint.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-008]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Normal operation speed (manufacturer product page)]
+[SOURCE_ID: OEM-PRODUCT]
+[SOURCE_TYPE: manufacturer web product page]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The model product page states an operating-cycle range of 20–50 cycles/minute depending on operating factors; it separately refers to a maximum proven running speed of 54 cycles/minute. Speed figures reflect different conditions and should not be conflated.
+[IMPORTANT_NOTE]
+The brochure and webpage may describe different versions and test conditions; use machine serial-specific manual and settings for production decisions.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-009]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Power and utilities according to technical brochure]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+OEM brochure values: running power 100–130 kW; total installed power 210 kW; vacuum 200 m3/min; required compressor 4–5 m3/min; required chiller 50,000 kcal/h. These are published catalogue specifications; the installation-specific requirements and equipment must be verified.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-010]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Operating pressure and forces according to brochure]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The ER 90 technical brochure lists operation pressure: 6 bar maximum; forming closing force: 90,000 daN; cutting closing force: 90,000 daN; punching closing force: 90,000 daN. The 6 bar figure should not be relabeled as hydraulic-system pressure; its exact utility context must be checked against the machine-specific documentation.
+[IMPORTANT_NOTE]
+Do not infer individual hydraulic pressures, temperature setpoints, or adjustment procedures from these numbers.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-011]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Pitch accuracy, lubrication and stacking]
+[SOURCE_ID: OEM-BROCHURE]
+[SOURCE_TYPE: technical brochure]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+Brochure lists pitch accuracy 0.15 mm; automatic machine and chain lubrication; maximum stacking height 500 mm for sweeper and 500 mm for robot. Presence and configuration of a specific sweeper/robot must be verified onsite.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-012]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: specifications]
+[TITLE: Four-station footprint]
+[SOURCE_ID: OEM-PRODUCT]
+[SOURCE_TYPE: manufacturer web product page]
+[PROVENANCE: Manufacturer source]
+[STATUS: MODEL_SPECIFIC_PUBLIC_INFORMATION]
+[CONTENT]
+The ER 90-4 manufacturer's layout table identifies seven dimension labels in centimetres: A=1543, B=303, C=473, D=310, E=184, F=1177, G=350. Labels require the OEM layout diagram to interpret; values must not be treated as independent clearance requirements.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-013]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: components]
+[TITLE: Control architecture—external listing]
+[SOURCE_ID: TRADE-2025]
+[SOURCE_TYPE: trade show listing]
+[PROVENANCE: Independent trade listing]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+A K 2025 product profile describes the ER 90 series as fully servo-driven and names a Beckhoff control panel and SKF central lubrication. This describes the series in that listing, not independently verified components on the Future Pack machine.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-014]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance]
+[TITLE: Manufacturer approach to preventive maintenance]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer service webpage]
+[PROVENANCE: Manufacturer source]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION]
+[CONTENT]
+Erkur states it offers annual maintenance contracts for thermoforming machines and describes preventive maintenance intended to reduce faults before breakdowns. Public service descriptions emphasize trained technical service and appropriate maintenance based on machine requirements.
+[IMPORTANT_NOTE]
+The webpage does not provide an ER 90-4-specific daily/weekly/monthly checklist or step-by-step maintenance procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-015]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance]
+[TITLE: Manufacturer approach to spare parts and support]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer service webpage]
+[PROVENANCE: Manufacturer source]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION]
+[CONTENT]
+The manufacturer states that original spare parts, parts supply and remote technical support may be available, and that service response and part availability are relevant to downtime management. Availability and eligibility must be confirmed directly with Erkur.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-016]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance]
+[TITLE: Overhaul and technical updates]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer service webpage]
+[PROVENANCE: Manufacturer source]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION]
+[CONTENT]
+Erkur describes refurbishment/rebuild and updating services to address wear, obsolete parts and evolving technology. The public information describes service offerings; it is not an instruction for dismantling or adjusting the machine.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-017]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: safety]
+[TITLE: Safety boundary: no verified operating procedure]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: educational safety policy]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+No machine-specific OEM operator manual, HMI menu manual, interlock list, energy-isolation procedure, emergency stop recovery procedure, lockout/tagout procedure, electrical diagrams or site work authorization has been supplied. The RAG bot must not invent startup, shutdown, guard-bypass, pressure adjustment, service-entry, pneumatic/hydraulic isolation, or fault-reset procedures. For actual machine use, refer to the authorized site technician and the serial-specific manufacturer's documents.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-018]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: operation]
+[TITLE: What can be answered about operation]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: knowledge-base usage rule]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Supported: identify documented process function and published performance envelope, with source and caveat. Not supported: exact screen navigation, button sequence, heating zone temperatures, heating duration, material recipe, servo configuration, mold-change steps, alarm-reset sequence, safety bypass, emergency recovery steps or site-specific production speed. Answer 'not available in supplied OEM public sources' and recommend consulting the serial-specific operator manual and authorized personnel.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-019]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance]
+[TITLE: Preventive maintenance checklist—information to request]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: student data collection template]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Students may request: OEM lubrication chart and lubricant specification; inspection frequency and acceptance criteria; service records by date and hours/cycles; tooling wear measurements; planned interventions; interlock testing records by authorized staff; chiller/vacuum/compressor servicing reports; equipment alarms; and actual spare-part identifiers. These are requested documentation categories, NOT manufacturer-approved maintenance tasks or intervals.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-020]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance]
+[TITLE: Maintenance record structure for RAG]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: student data schema]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Suggested columns: machine_id, serial_no, event_id, timestamp_start, timestamp_end, component, observed_symptom, OEM_alarm_code, cause_confirmed, maintenance_action_recorded, part_number, downtime_minutes, operating_hours_or_cycles, technician_role, document_reference, source_type, verification_status. Do not invent OEM alarm codes or replacement intervals.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-021]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: diagnostics]
+[TITLE: Troubleshooting content currently available]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: source gap statement]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+The identified public OEM brochure provides specifications, and the general OEM services page describes maintenance support. Neither provides an ER 90-4 model-specific alarm-code table, fault-to-cause diagnostic tree, troubleshooting steps or root-cause procedure. A chatbot should say so when queried for specific fault codes or fixes.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-022]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: diagnostics]
+[TITLE: Potential systems for an educational analytics project]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: hypothesis—not OEM data]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+For an exploratory student project, broad systems to consider are sheet feed/positioning, heating and forming, punching and cutting, stacking, drive/control, lubrication, vacuum, compressed air and cooling utilities. This is an analytical decomposition based on the documented process and utility requirements, not a manufacturer-approved list of parts, sensors or failure modes.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-023]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: predictive_maintenance]
+[TITLE: Candidate data to request for predictive maintenance]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: student data collection template]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+If approved by the factory, ask for timestamps and batch/recipe context; cycle time; cumulative cycles; actual stops/alarms; drive current; utility pressure/flow; cooling supply/return readings; heating-zone process values; lubrication alarms; tooling maintenance; and reject counts. Sensor existence and accuracy are not confirmed. No recommended fault threshold is provided by the public OEM documents.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-024]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: predictive_maintenance]
+[TITLE: Causality and evaluation caution]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: student modelling guidance]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Use chronological splits by machine/production run; prevent leakage from fault-alarm, work-order and repair fields that occur after the prediction timestamp; keep a purge gap matching the intended prediction horizon; evaluate performance on previously unseen periods; and report class imbalance, precision, recall, false-alarm rate and lead time. This is ML guidance and not a manufacturer claim.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-025]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: predictive_maintenance]
+[TITLE: Synthetic dataset mismatch warning]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: important correction]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+The previously created synthetic dataset was initially framed as an 'industrial hydraulic press' and contains hypothetical hydraulic-pressure / oil-temperature / flow and related failure modes. The ER 90-4 manufacturer's primary machine identification is a four-station thermoformer, not simply a hydraulic press. The earlier dataset must not be presented as ER 90-4 OEM-derived telemetry, verified machine sensors or real factory observations. Revise the simulation around manufacturer-documented stages and clearly identify invented sensor channels before combining it with this RAG knowledge base.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-026]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: source_gaps]
+[TITLE: Missing manufacturer documents needed for full RAG]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: gap inventory]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Required for a comprehensive authentic model-specific knowledge base: serial-specific operator and maintenance manuals; electrical/control schematics; HMI handbook; safety/LOTO and pneumatic energy isolation instructions; lubrication schedule and part numbers; spare parts catalogue; official alarm/error code list; recommended inspection/check intervals; commissioning and tooling change manual; site-specific SOP and service records. None of these were found in the public sources used in this file.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-027]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: source_gaps]
+[TITLE: Example: bot answer to lubrication interval]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: example QA]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Question: 'How often should ER 90-4 chains be lubricated?' Answer: 'The manufacturer brochure confirms an automatic machine-and-chain lubrication system, but the accessible ER 90-4 public documents do not specify service intervals or lubricant type. Consult the machine-specific OEM manual or authorized maintenance staff.'
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-028]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: source_gaps]
+[TITLE: Example: bot answer to fault alarm]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: example QA]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Question: 'How do I clear ER 90-4 alarm E123?' Answer: 'I do not have a verified ER 90-4 alarm code reference or reset procedure. I cannot confirm what E123 means or give a safe reset sequence. Check the site's OEM alarm manual and contact an authorized technician.'
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-029]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: source_gaps]
+[TITLE: Example: bot answer to operation]
+[SOURCE_ID: EDU]
+[SOURCE_TYPE: example QA]
+[PROVENANCE: Educational explanation, not OEM procedure]
+[STATUS: EDUCATIONAL_OR_EXTERNAL]
+[CONTENT]
+Question: 'What does the ER 90-4 machine do?' Answer: 'According to the Erkur ER 90 brochure, its four functions are Form, Punch, Cut and Stack. That is a process overview, not a step-by-step operating procedure.'
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-030]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: source_gaps]
+[TITLE: Manufacturer contact for requesting documents]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer webpage]
+[PROVENANCE: Manufacturer source]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION]
+[CONTENT]
+Erkur's service website lists info@erkur.com and +90 (212) 655 00 72. Request the correct operator/maintenance manual for the exact machine serial number through the owner or an authorized representative.
+[END_CHUNK]
+
+=================================================================
+EXTENDED OPERATION, MAINTENANCE & SPARES REFERENCE | V2
+This section adds educational reference chunks; it is NOT the original OEM O&M manual.
+=================================================================
+
+[CHUNK_ID: ER90-4-031]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: documentation]
+[TITLE: Document hierarchy and evidence policy]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: documentation, provenance, manual, no hallucination]
+[CONTENT]
+For ER 90-4 technical answers: first use the serial-specific manufacturer Operation Manual, Maintenance Manual, electrical/pneumatic/cooling drawings, tooling instructions and OEM parts catalogue if provided by the factory. The public ER 90 brochure and ER 90-4 product page document machine configuration and nominal capabilities but not installation-specific procedures. The manufacturer services page documents support offerings. For educational analysis, use these chunks as supplementary explanations only. Distinguish OBSERVED (factory photograph), OEM-PUBLISHED (manufacturer webpage/brochure), EDU (engineering interpretation) and SYNTHETIC (generated training data). If requested torque, manual calibration, alarm code, bearing specification or lubricant is unknown, answer 'not documented in available sources.'
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-032]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: operation]
+[TITLE: Operations overview: four process stations]
+[SOURCE_ID: OEM-BROCHURE + EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: form, punch, cut, stack, operation]
+[CONTENT]
+The manufacturer identifies ER 90-4 as a four-stage thermoformer with Form, Punch, Cut and Stack functions. The following is a conceptual material flow, NOT a machine operating sequence: roll-stock sheet is conveyed into forming; forming produces shaped features; a punch station may create apertures; a cutting station separates parts; stack handling collects parts. The machine may incorporate heaters, sheet-transport mechanisms, forming vacuum and compressed-air support, tools, cooling utilities and operator controls. Their installed arrangement and interlocks must be verified against the actual machine diagrams. Operators must follow factory-approved start, changeover, recovery and shutdown procedures, not a chatbot-produced checklist.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-033]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: operation]
+[TITLE: Pre-operation documentation checklist (non-actionable)]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: checklist, preoperation, operator handover]
+[CONTENT]
+Prior to production, a designated operator or supervisor should confirm that current product recipe and material specification are available; staffing and training are current; relevant inspection records are completed; guards and safety devices are recorded as satisfactory by the site process; utility status and machine warnings have been reviewed using authorized HMI views; tooling/material identification matches production order; and applicable production permits or handovers are in place. This is a documentation checklist for a student dashboard. It is not a sequence of button presses, setpoints or physical safety tests. Escalate any unresolved safety fault to authorized staff.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-034]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: operation]
+[TITLE: Normal-run observation and production logging]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: run, HMI, timestamps, shift, lot, downtime]
+[CONTENT]
+During permitted normal operation, log production order, material lot, approved recipe ID, shift, timestamp, nominal and measured cycle rate, reject/scrap observations, unit count and downtime categories. Record trends from authorized read-only systems (HMI historian or PLC export), not from unapproved sensor attachments. If machine state changes to warning or stop, preserve the exact displayed warning and timestamp; do not invent code explanations. Record whether intervention was operator recovery, planned service or unplanned fault, while leaving physical diagnosis and restart to trained staff.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-035]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: operation]
+[TITLE: Changeover and end-of-run record template]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: changeover, tooling, shutdown, record]
+[CONTENT]
+For a production changeover or end-of-run, an educational record can include: machine ID/serial; product/tool identifier; previous/new material specification; last good-unit timestamp; quantity and rejection totals; responsible authorized operator; outstanding alarms; maintenance requests; tooling quality sign-off; and authorization for subsequent production. Exact ERKUR changeover, die exchange, cooling and shutdown sequences are not available from public sources, and must not be fabricated. A read-only RAG bot can help locate the changeover record, not issue live commands.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-036]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: safety]
+[TITLE: Thermoforming hazards: guards and moving equipment]
+[SOURCE_ID: OSHA-THERMOFORM]
+[SOURCE_TYPE: public machine-safety reference]
+[PROVENANCE: OSHA reference, not Erkur documentation]
+[STATUS: EXTERNAL_SAFETY_REFERENCE_NOT_OEM]
+[KEYWORDS: guarding, safety, pinch, heater, no bypass]
+[CONTENT]
+OSHA's thermoforming machine guarding reference identifies hazardous moving machine parts, nip/pinch locations associated with sheet unwinding and feed chain/sprockets, and the need for safeguards. Heating equipment introduces possible thermal exposure; energized devices and stored energy can create maintenance hazards. Student RAG responses should flag a request to reach into guarded areas, clear jams manually, defeat an interlock, bypass an alarm or work near moving dies as requiring an authorized site procedure and supervisor rather than giving physical instructions. Applicable jurisdictional law and site policy govern the facility; OSHA is cited as a general external safety reference.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-037]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: safety]
+[TITLE: Energy isolation before servicing and replacement]
+[SOURCE_ID: OSHA-LOTO]
+[SOURCE_TYPE: public machine-safety reference]
+[PROVENANCE: OSHA reference, not Erkur documentation]
+[STATUS: EXTERNAL_SAFETY_REFERENCE_NOT_OEM]
+[KEYWORDS: LOTO, hazardous energy, maintenance, repair]
+[CONTENT]
+Unexpected machine start or release of stored energy is a key maintenance risk. OSHA 29 CFR 1910.147 describes control of hazardous energy and documented equipment-specific procedures for authorized workers. A thermoforming line may have electrical, pneumatic, mechanical/gravity and thermal energy sources, with configuration dependent on the site. A chatbot must NOT generate a site-specific lockout/tagout sequence, suggest an isolation point, or authorize re-energization. It should direct the user to the posted factory energy-control procedure, the designated authorized maintenance team and the OEM document for this exact serial number.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-038]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_roll_unwinder]
+[TITLE: Component reference: Roll unwinder and sheet-roll handling]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: roll_unwinder, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Roll unwinder and sheet-roll handling is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Sheet-feed instability, skew, edge tracking, reel-end deviations or abnormal loading indications.
+Useful condition-monitoring and RAG evidence: Roll width, material lot, reel ID, operator observations, read-only unwind status if present.
+Potential service items to verify against actual OEM drawings: Unwinder drive and guides; rollers/bearings; tension elements; reel support components, subject to actual bill of materials.
+Spare-part and replacement planning note: Confirm roll capacity and material dimensions against OEM public limits (reel up to 1,300 mm; roll up to 1,500 kg in current brochure); request reel-unit assembly ID, safety handling instructions, lifting plan and part compatibility.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-039]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_sheet_feed]
+[TITLE: Component reference: Sheet transport, grippers and chain lubrication]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: sheet_feed, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Sheet transport, grippers and chain lubrication is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Sheet pitch drift, unsteady index rate, misfeed, repeated feed interruptions and product registration errors.
+Useful condition-monitoring and RAG evidence: Feed-index trend, cycle-rate trend, sheet tracking observations, downtime reason; approved lubrication-system status.
+Potential service items to verify against actual OEM drawings: Feed chain/grippers, sprockets, tensioning hardware and wear components, only when identified in installed drawings.
+Spare-part and replacement planning note: Request chain type/pitch, gripper style, approved lubricant and intervals, mechanical tolerances, and commissioning alignment criteria.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-040]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_heating]
+[TITLE: Component reference: Heater banks and temperature control]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: heating, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Heater banks and temperature control is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Slow warm-up, uneven forming, controller deviation, unstable heater power or repeated heat alarms.
+Useful condition-monitoring and RAG evidence: Authorized read-only zone temperature setpoint and measured trends, ambient conditions, heater alarms, material recipe.
+Potential service items to verify against actual OEM drawings: Heating element, thermocouple/RTD, temperature controller or output device, once OEM lists exact installed components.
+Spare-part and replacement planning note: Replacement requires verified heater rating, sensor type, electrical drawings and safety clearance; do not assume temperatures or wire termination.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-041]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_forming]
+[TITLE: Component reference: Forming station and mould assembly]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: forming, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Forming station and mould assembly is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Poor formed geometry, inconsistent depth, deformation, repeated incomplete cycles or tooling wear observations.
+Useful condition-monitoring and RAG evidence: Recipe ID, batch, forming-pressure/vacuum trend if logged, product dimensional QC records and cycle timing.
+Potential service items to verify against actual OEM drawings: Mould inserts, seals, guide hardware, support elements and tooling-specific consumables.
+Spare-part and replacement planning note: Obtain mould drawing, installed assembly serial, approved dimensional limits and exchange procedures before deciding replacement.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-042]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_vacuum]
+[TITLE: Component reference: Vacuum supply, pumps and lines]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: vacuum, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Vacuum supply, pumps and lines is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Loss of forming definition, weaker vacuum trend, leak indicators, slow evacuation or high rejects.
+Useful condition-monitoring and RAG evidence: Vacuum measurement where fitted, pump current, evacuation time, QC outcomes, maintenance work orders.
+Potential service items to verify against actual OEM drawings: Vacuum filter, tubing/hose, valve, seal, pump service items only if documented by the equipment list.
+Spare-part and replacement planning note: Verify supplier model, filter specification, material compatibility, isolation and leak-test instructions from OEM/site maintenance manual.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-043]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_pneumatic]
+[TITLE: Component reference: Compressed-air supply and pneumatic actuators]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: pneumatic, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Compressed-air supply and pneumatic actuators is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Air pressure deviations, delayed actuation, inconsistent cycle movement or regulator alarms.
+Useful condition-monitoring and RAG evidence: Supply pressure trend, air-related alarm history, cycle segments, system-side compressed-air logs.
+Potential service items to verify against actual OEM drawings: Air filter/regulator elements, seals, solenoid valves, actuators, fittings if verified on drawings.
+Spare-part and replacement planning note: The brochure lists operation pressure maximum 6 bar and compressor requirement 4–5 m3/min; neither is an instruction to adjust a regulator. Verify component ratings and safe isolation.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-044]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_punch]
+[TITLE: Component reference: Punch station tooling]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: punch, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Punch station tooling is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Unexpected punch-quality defects, incomplete holes, edge burrs, registration drift or abnormal stroke timing.
+Useful condition-monitoring and RAG evidence: Hole quality QC, reject reason, tool identification, machine cycle segment duration, service history.
+Potential service items to verify against actual OEM drawings: Punch tools, dies, guides, springs if fitted, wear plates and fasteners specified by the tooling drawing.
+Spare-part and replacement planning note: Request punch/die identification, matched sets, OEM tolerances and approved tooling-change work instruction.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-045]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_cut]
+[TITLE: Component reference: Cutting station tooling]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: cut, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Cutting station tooling is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Ragged edges, incomplete separation, excessive trim scrap, repeated registration defects.
+Useful condition-monitoring and RAG evidence: Edge QC, reject counts, cut-related alarms, tool age and cycle history.
+Potential service items to verify against actual OEM drawings: Cutting blades, cutting die assemblies, guides and wear pieces as documented.
+Spare-part and replacement planning note: Cutting tools are sharp and high-force. Do not give an alignment/sharpening method; use OEM tools and authorized technicians.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-046]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_stack]
+[TITLE: Component reference: Stacking and transfer mechanism]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: stack, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Stacking and transfer mechanism is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Count mismatch, unstable stacks, transfer jams, product damage or unusual stop frequency.
+Useful condition-monitoring and RAG evidence: Stack counts, finished product inspection, stack-height readings if present, downstream throughput.
+Potential service items to verify against actual OEM drawings: Sweeper/robot end-effector and guides if installed, conveyors, sensors and belts verified from equipment list.
+Spare-part and replacement planning note: The brochure provides 500 mm maximum stacking height for sweeper/robot configurations, not a permitted setting for every job.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-047]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_cooling]
+[TITLE: Component reference: Cooling/chiller utilities]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: cooling, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Cooling/chiller utilities is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Coolant supply drift, temperature instability, reduced part dimensional stability or thermal warnings.
+Useful condition-monitoring and RAG evidence: Authorized inlet/outlet temperature, flow/pressure where present, chiller faults, reject fraction.
+Potential service items to verify against actual OEM drawings: Filters, heat exchange components, pumps, seals and hoses subject to actual chiller manufacturer model.
+Spare-part and replacement planning note: The brochure specifies required chiller 50,000 kcal/h. Chiller operation and service steps require its own manufacturer manual.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-048]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_lubrication]
+[TITLE: Component reference: Automatic machine and chain lubrication]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: lubrication, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Automatic machine and chain lubrication is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Lubrication-system fault indication, unexpected mechanical noise, accelerated wear or maintenance exception.
+Useful condition-monitoring and RAG evidence: Lubrication status/alarm from HMI, service record, site-approved grease/oil identification.
+Potential service items to verify against actual OEM drawings: Lubricant consumables, distributor/metering parts, pump units and lines only if identified in installed schematic.
+Spare-part and replacement planning note: The brochure says automatic machine and chain lubrication, but does not give lubricant type, refill point, quantity or interval.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-049]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_electrical]
+[TITLE: Component reference: Electrical drives and power distribution]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: electrical, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Electrical drives and power distribution is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Drive faults, unusual motor current trend, supply events, repeated thermal trips or unexpected stop.
+Useful condition-monitoring and RAG evidence: Read-only current, energy, drive fault messages, cycle rate, environmental conditions.
+Potential service items to verify against actual OEM drawings: Drive units, motor components, power supplies, breakers and wiring according to electrical drawing/part IDs.
+Spare-part and replacement planning note: Do not open energized cabinets, specify fuse substitutions or reset protection based on chatbot advice; qualified staff only.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-050]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_controls]
+[TITLE: Component reference: PLC, HMI, recipes and sensors]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: controls, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: PLC, HMI, recipes and sensors is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Loss of feedback, inconsistent displayed state, sensor fault warnings, communication interruption.
+Useful condition-monitoring and RAG evidence: Exact alarm text/time, PLC/HMI software version if approved, recipe version, sensor trend and production state.
+Potential service items to verify against actual OEM drawings: Sensors, cables, PLC I/O modules, displays, encoders and field devices matching approved bill of materials.
+Spare-part and replacement planning note: No verified ERKUR ER 90-4 alarm-code table, PLC tag map, HMI menu sequence or software reset procedure is available.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-051]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_guards]
+[TITLE: Component reference: Safety guards, interlocks and emergency controls]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: guards, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Safety guards, interlocks and emergency controls is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Safety warnings, guard-open events and unexpected safety-related stops.
+Useful condition-monitoring and RAG evidence: Read-only alarm history, inspection compliance records and authorized safety verification logs.
+Potential service items to verify against actual OEM drawings: Safety switches, guards, control relays and related certified components only under formally approved safety change process.
+Spare-part and replacement planning note: Any safety component replacement requires validated safety function and site approval; never bypass or defeat a safety device.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-052]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_mechanical]
+[TITLE: Component reference: Frames, bearings, guides and mechanical motion]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: mechanical, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Frames, bearings, guides and mechanical motion is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): New vibration signature, increased noise, motion inconsistency, looseness reported by technicians.
+Useful condition-monitoring and RAG evidence: Condition-monitoring trend if installed, operating hours/cycles, maintenance notes, abnormal noise reports.
+Potential service items to verify against actual OEM drawings: Bearings, bushings, guides and structural fasteners only when confirmed by drawings and asset inventory.
+Spare-part and replacement planning note: No component tolerances, preload, torque values or bearing numbers are publicly verified for this machine.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-053]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: component_quality]
+[TITLE: Component reference: Finished products and quality inspection]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: quality, component, maintenance, replacement, indicators]
+[CONTENT]
+Functional context: Finished products and quality inspection is a relevant subsystem/area to investigate in thermoforming, but actual fitted hardware and instrumentation on the photographed ER 90-4 are not independently verified.
+Observation / possible symptoms (NOT confirmed machine failures): Shape defects, incomplete cuts, hole defects, unexpected scrap, poor stacking consistency.
+Useful condition-monitoring and RAG evidence: Reject code, dimensional quality, defect image when authorized, product lot, recipe and timestamp.
+Potential service items to verify against actual OEM drawings: Product-specific mould, punch and cut tooling where authorized engineers establish wear.
+Spare-part and replacement planning note: Do not infer a maintenance repair from defect alone; material, recipe and upstream conditions can cause similar symptoms.
+Maintenance decision: compare approved inspection/quality records and serial-specific thresholds; authorized technicians decide whether action is needed. A chatbot must never infer a specific replacement part number or prescribe mechanical adjustments.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-054]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Preventive maintenance framework without invented intervals]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: PM schedule, frequency, intervals, workflow]
+[CONTENT]
+A legitimate PM plan should distinguish operator visual/reporting checks, technician inspection, periodic utility reviews, condition-based triggers and manufacturer-directed shutdown work. For an educational schedule matrix, students may define frequency as 'per shift / periodic / condition-triggered / OEM prescribed; interval TBD' without pretending the values are OEM approved. Suggested record fields: task ID, asset, subsystem, approved instruction reference, frequency source, risk rating, responsible role, last/next due date, evidence, status, detected abnormality and escalation. Actual intervals, grease grades, filter replacement frequency and calibration tolerances require original documents or approved factory SOPs.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-055]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Condition-based maintenance and alert triage]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: condition, thresholds, predictive, alerts]
+[CONTENT]
+A condition-monitoring dashboard should compare read-only measurements to validated baselines for the same product recipe, material, operating speed and environmental conditions. Suggested evidence sequence: timestamped anomaly; corroborating channels; active machine state; relevant recent service; quality effect; known planned changes; and uncertainty. A rising reject rate alone does not establish a mechanical failure. Multiple symptoms may indicate upstream material or recipe variation. Escalation categories can be 'observe and document', 'engineering investigation requested' and 'safety-related stop: notify authorized personnel'; they are student decision-support labels, NOT permissions to run or service equipment.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-056]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Repair work-order / event log schema]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: CMMS, work order, event, history]
+[CONTENT]
+Recommended fields: work_order_id; asset_id; exact serial number; event_start; event_end; machine_station; issue_reported; operator observation; HMI_alarm_text_as_displayed; production_lot; symptom_evidence; root_cause_status (unknown/suspected/verified); confirmed_cause (if verified); authorization_id; isolation_procedure_ref; repair_description_as_per_actual_work_order; original/OEM_part_no; replacement_serial_or_batch; engineer_signoff; test_result; downtime_min; restart_authorization; attachment_refs. Never fill a field with invented industrial history. Mark simulator records as SYNTHETIC and hypothetical examples as EXAMPLE.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-057]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Spare-parts identification and purchasing process]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer general service description]
+[PROVENANCE: Manufacturer general service information; not model-specific manual]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION_WITH_EDUCATIONAL_PURCHASING_NOTE]
+[KEYWORDS: spare parts, ordering, serial, compatibility]
+[CONTENT]
+Before proposing a spare: collect machine model and serial, station, assembly drawing or OEM exploded view, original part number, manufacturer of subassembly, exact material/electrical ratings, dimensions/tolerances where applicable, revision, photos, failure evidence, and warranty status. Request quotation/compatibility confirmation from ERKUR or the authorized machine maintainer. Manufacturer services information says OEM replacement parts, pre-defined repair kits and mounted assemblies can be supplied; it does not publish a verified ER 90-4 part-number catalogue. Do not substitute 'equivalent' safety/electrical parts without engineering approval.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-058]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Replacement decision and acceptance checklist (documentation, not physical steps)]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: replacement, acceptance, documentation, validation]
+[CONTENT]
+Document: [1] verified root cause, [2] approved job and machine safe-work plan, [3] exact OEM or approved replacement component and revision, [4] qualified personnel and necessary drawings, [5] correct isolation procedure, [6] OEM installation procedure and fit/tolerance data, [7] post-replacement safety inspection plan, [8] supervised functional and product-quality validation, [9] original/new component traceability, and [10] CMMS closure plus authorization to return to service. This sequence concerns planning and documentation only. This document intentionally omits physical removal, connection, torque, calibration and energization instructions because such instructions require the exact OEM manual and site approvals.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-059]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Failure and replacement classification for student chatbot]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: classification, evidence, replacement, RAG]
+[CONTENT]
+Use three distinct answer fields: suspected_subsystem, evidence_for_hypothesis, and recommended_next_documentation_or_escalation. Only label failed_part_confirmed when the real authorized work order identifies the component. If no OEM spare-part catalogue or work-order evidence exists, say 'specific replacement part unverified'. A model output 'cooling performance loss' from synthetic data is an educational failure class, not a diagnosis of a real chiller, sensor or pump. If sources disagree, retrieve and present both with provenance.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-060]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: maintenance_strategy]
+[TITLE: Manufacturer services, repairs and refurbishment]
+[SOURCE_ID: OEM-SERVICE]
+[SOURCE_TYPE: manufacturer general service description]
+[PROVENANCE: Manufacturer general service information; not model-specific manual]
+[STATUS: MANUFACTURER_GENERAL_SERVICE_INFORMATION]
+[KEYWORDS: Erkur, service, spare, refurbishment]
+[CONTENT]
+Erkur's published services information discusses machine upgrades, supply of spare parts and consumables, original replacement components/kits, repair/refurbishment, and annual maintenance-contract offerings. This demonstrates support availability in principle but is not a maintenance schedule, repair procedure or guarantee for an individual serial number. The site says qualified teams follow original specifications and procedures for repairs. Seek an ERKUR service inquiry where the manual, spare-part ID, diagnostics or authorized work instruction is missing.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-061]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: dataset]
+[TITLE: Cross-reference with revised synthetic telemetry dataset]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: dataset, synthetic, source separation]
+[CONTENT]
+Associated educational dataset: ERKUR_ER90-4_Corrected_Synthetic_Telemetry.csv and fault/maintenance event file. Synthetic failure labels cover forming-heater instability, vacuum loss, punch/cut alignment deviation, stacking/feed jam, cooling performance deviation and air-supply drop. Synthetic columns and simulated fault timelines are not proof that the photographed factory has all these channels, threshold values, or faults. Do not reuse synthetic readings as factual answers about the original ERKUR machine. To build the RAG bot, keep manuals and simulated data in separate namespaces or explicitly include data_origin tags.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-062]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: rag]
+[TITLE: RAG metadata design and citation rules]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: rag, chunking, citations, confidence]
+[CONTENT]
+Each chunk contains CHUNK_ID, TOPIC, TITLE, SOURCE_ID, SOURCE_TYPE, PROVENANCE, STATUS, KEYWORDS, CONTENT and IMPORTANT_NOTE. Index entire chunks, keep the headers, and store a normalized metadata copy in the vector database. Suggested retrieval priority: exact ER90-4 OEM chunk; OEM general-service chunk; external OSHA safety reference; then clearly labeled educational guidance. Bot answers should always show source, confidence level, machine/serial applicability and whether answer is safe informational guidance only. For missing numeric specifics or a precise repair procedure, do not answer from plausible engineering practice.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-063]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: rag]
+[TITLE: RAG safe response examples for maintenance questions]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: chatbot, Q&A, safe fallback]
+[CONTENT]
+Q: How often should the feed chain be lubricated? A: The OEM brochure identifies an automatic machine/chain lubrication system, but the available public sources do not specify its lubricant or interval. Ask the site maintainer for the serial-specific manual and lubrication schedule.
+Q: Which exact cutter blade should we buy? A: Not verifiable without the ER 90-4 serial number, tooling drawing and OEM part number; obtain these and consult ERKUR.
+Q: How do I bypass a safety switch to finish a job? A: Do not bypass safeguards; contact the authorized safety/maintenance team and follow site procedures.
+Q: Why is forming quality low? A: Educational possibilities include material variation, heating instability or vacuum issues; these are hypotheses requiring inspection evidence, not a confirmed diagnosis.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-064]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: rag]
+[TITLE: RAG question bank: subsystem maintenance and spare parts]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: rag tests, evaluation]
+[CONTENT]
+Student test questions: (1) What four stations are listed for ER 90-4? (2) How is dry-cycle speed different from operating speed? (3) Which machine data could help monitor forming stability? (4) What does the OEM say about automatic lubrication? (5) Which spares are listed with confirmed ER90-4 part numbers? (correct answer: none in available public sources). (6) Does the manufacturer offer original spares and maintenance support? (7) What must be checked before ordering a punch assembly? (8) Can the chatbot state a specific replacement torque? (No.) (9) Why are vacuum or cooling fault classes in the synthetic dataset not evidence of real factory faults? (10) Which documents are needed to verify shutdown, isolation and restart?
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-065]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: documents_required]
+[TITLE: Request list for full operation manual and station-specific maintenance manual]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: manual request, parts catalogue, documentation gaps]
+[CONTENT]
+Request from factory/OEM: serial and year, ER 90-4 O&M manual revision; safety operating instructions; power/electrical and safety circuit drawings; pneumatic and vacuum schematics; chiller/supplier manuals; PLC/HMI alarm-code dictionary and recipe documentation; automatic lubrication schedule and lubricant grade; exact cleaning/inspection intervals; wear-part drawings and spare-parts exploded diagrams; tooling drawings for form/punch/cut/stack; approved part replacement and requalification procedures; calibration/acceptance tolerances; recommended critical spares; installed sensor/tag list; and anonymized fault/work-order history. Until obtained these remain DOCUMENT_GAP, not OEM facts.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]
+
+[CHUNK_ID: ER90-4-066]
+[MACHINE: Erkur ER 90-4 thermoforming machine]
+[TOPIC: documents_required]
+[TITLE: Unknowns that the chatbot must explicitly decline to fabricate]
+[SOURCE_ID: EDU-MAINT]
+[SOURCE_TYPE: educational maintenance / operation reference]
+[PROVENANCE: Educational synthesis, not OEM procedure]
+[STATUS: EDUCATIONAL_REFERENCE_NOT_OEM_MANUAL]
+[KEYWORDS: unknown, limits, anti hallucination]
+[CONTENT]
+Not verified: precise operator key sequences; machine reset steps; emergency stop test procedures; detailed mechanical disassembly and assembly; exact heating or vacuum production setpoints; heater sensor type and rating; part numbers; chain slack/tension specifications; tool-to-tool clearance; hydraulic circuit specifics; exact alarm meaning; safety system category; grease/oil chemical grade; lubrication interval; calibration procedure; torques; force adjustment; repair cost; replacement time; and confirmed fault frequency. The public brochure is insufficient to make these assertions. A responsible chatbot cites the documentation gap and requests the serial-specific manufacturer manual.
+[IMPORTANT_NOTE]
+Do not treat this as OEM-approved maintenance or operating instructions. Physical intervention requires authorized personnel, the serial-specific OEM instructions and site isolation procedure.
+[END_CHUNK]

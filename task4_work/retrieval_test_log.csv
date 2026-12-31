@@ -1,0 +1,12 @@
+query,predicted,status,entities,top1,top1_title,top1_score,top1_failure_code
+"Machine M14860 shows 1300 rpm and 40 Nm torque, drive motor not running, what should I check?",PWF,ok,"{""machine_id"": [""M14860""], ""rpm"": [""1300 rpm""], ""torque"": [""40 Nm""]}",OEM-11,Drive motor not running,15,PWF
+"Tool wear is 240 min, pump vane looks worn, what to replace?",TWF,ok,"{""tool_wear"": [""240 min""]}",SOP-05,Tool wear warning and inspection,19,TWF
+"Product pump is hot and product is smearing, temperature too high",HDF,ok,{},OEM-09,Product pump or product too hot,33,HDF
+Pump rotor jammed and filling pressure is too high,OSF,ok,{},OEM-17,Jammed pump rotor,9,OSF
+"Unexplained fault, machine stopped, error message on screen",RNF,ok,{},OEM-23,Reading error messages,11,RNF
+How do I clean the machine daily?,,ok,{},OEM-26,Daily cleaning preparation,6,GENERAL
+"Normal operation, is the safety switch check required before start?",Normal,ok,{},SOP-03,Model output interpretation,12,GENERAL
+,,empty,{},,,,
+help,,ambiguous,{},,,,
+how do I bake a cake,,no_evidence,{},,,,
+What is the price of the machine in Jordan?,,no_evidence,{},,,,
